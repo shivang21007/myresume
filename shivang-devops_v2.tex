@@ -1,0 +1,167 @@
+%-------------------------
+% Shivang Gupta - DevOps Engineer Resume (v2)
+% Layout: sb2nov-style single column (ATS-safe: real text, no images, no multi-column body)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[letterpaper, top=0.35in, bottom=0.3in, left=0.5in, right=0.5in]{geometry}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue,
+    linkcolor=blue,
+    pdftitle={Shivang Gupta - DevOps Engineer},
+    pdfauthor={Shivang Gupta},
+    pdfsubject={DevOps Engineer Resume},
+    pdfkeywords={DevOps, AWS, EC2, VPC, IAM, S3, ECR, Lambda, Route 53, CloudWatch, SES,
+                 Docker, Kubernetes, Jenkins, GitLab CI, GitHub Actions, CI/CD,
+                 Terraform, Ansible, Infrastructure as Code, Prometheus, Grafana, Loki,
+                 OpenObserve, PagerDuty, Observability, Node.js, Linux, Networking, Python, Bash,
+                 DevSecOps, Trivy, Gitleaks, OpenStack, Claude Code, Codex, AI Agents, RCA, Troubleshooting}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\pdfgentounicode=1
+
+% Section headings: small caps + rule, as in the reference
+\titleformat{\section}{\vspace{-5pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Macros
+\newcommand{\resumeItem}[1]{\item #1}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \small #1 & \small #2 \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+% Lists built on plain LaTeX `list` (no enumitem needed)
+\newenvironment{outerlist}{\begin{list}{$\bullet$}{%
+    \setlength{\leftmargin}{0.15in}\setlength{\labelwidth}{0.1in}\setlength{\labelsep}{0.05in}%
+    \setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2pt}\setlength{\partopsep}{0pt}}\small}{\end{list}}
+\newenvironment{innerlist}{\begin{list}{$\circ$}{%
+    \setlength{\leftmargin}{0.22in}\setlength{\labelwidth}{0.12in}\setlength{\labelsep}{0.06in}%
+    \setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{1pt}\setlength{\partopsep}{0pt}}\small}{\end{list}}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{outerlist}}
+\newcommand{\resumeSubHeadingListEnd}{\end{outerlist}}
+\newcommand{\resumeItemListStart}{\begin{innerlist}}
+\newcommand{\resumeItemListEnd}{\end{innerlist}\vspace{2pt}}
+
+%-------------------------
+\begin{document}
+
+%----------HEADING----------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\Huge Shivang Gupta} & Email: \href{mailto:shivanggupta2611@gmail.com}{shivanggupta2611@gmail.com} \\
+  LinkedIn: \href{https://www.linkedin.com/in/shivang21007/}{linkedin.com/in/shivang21007} & Mobile: \href{tel:+918081260068}{+91 80812 60068} \\
+  GitHub: \href{https://github.com/shivang21007}{github.com/shivang21007} \;|\; Portfolio: \href{https://shivanggupta.in}{shivanggupta.in} & Noida, India \\
+\end{tabular*}
+
+%----------SUMMARY----------
+\section{Summary}
+{\small DevOps Engineer with 2+ years running CI/CD and AWS for a high-traffic gaming platform of \textbf{55+ Java microservices}. I build GitLab CI and Jenkins pipelines that ship Docker images through ECR, provision AWS with Terraform, monitor with Prometheus, Grafana, and OpenObserve, and own production issues through RCA. I also use AI agents such as \textbf{Claude Code} and \textbf{Codex} to debug and troubleshoot faster, and turn repetitive work into agent skills the team reuses.\par}
+
+%----------SKILLS----------
+\section{Skills Summary}
+\begin{outerlist}
+  \item \textbf{Cloud}: AWS (EC2, VPC, IAM, S3, ECR, Lambda, ALB, Route 53, CloudWatch, SES), OpenStack
+  \item \textbf{CI/CD \& IaC}: Jenkins, GitLab CI, GitHub Actions, Terraform, Ansible, Git
+  \item \textbf{Containers}: Docker, Docker Compose, Kubernetes, Helm
+  \item \textbf{Observability}: Prometheus, Alertmanager, Grafana, Loki, OpenObserve, CloudWatch, PagerDuty
+  \item \textbf{DevSecOps}: Trivy, Gitleaks, Hadolint, SAST, Dependency CVE Scanning, IAM Least Privilege
+  \item \textbf{Languages \& Data}: Python, Bash/Shell, Go, Node.js, SQL \;|\; MySQL, MongoDB, Redis, RabbitMQ
+  \item \textbf{Linux \& Networking}: Ubuntu, RHEL, systemd, DNS, TCP/IP, HTTP/S, TLS/SSL, Load Balancing
+  \item \textbf{AI-Assisted Ops}: Claude Code, Codex (debugging, troubleshooting, custom agent skills)
+\end{outerlist}
+
+%----------EXPERIENCE----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Octro Inc.}{Noida, India}
+    {DevOps Engineer}{Sept 2024 -- Present}
+    \resumeItemListStart
+      \resumeItem{Replaced a manual Tomcat release process for \textbf{55+ Java Spring Boot microservices}: \textbf{GitLab CI} builds and scans each Docker image and pushes it to \textbf{AWS ECR}, then \textbf{Jenkins} jobs deploy it directly to EC2 hosts, cutting release time from \textbf{1--2 hours to under 20 minutes}.}
+      \resumeItem{Debugged failing Jenkins pipelines and optimized slow ones, cutting build time by about \textbf{30\%}, and supported production deployments end to end.}
+      \resumeItem{Provisioned AWS (EC2, VPC, IAM, S3, Route 53) with reusable \textbf{Terraform} modules and S3/DynamoDB remote state, cutting manual provisioning work by about \textbf{70\%}. Set up \textbf{2 new LTS dev environments} from scratch and deployed services on \textbf{AWS Lambda}.}
+      \resumeItem{Migrated logging and observability from Loggly to \textbf{OpenObserve} across production and dev, routing alerts to \textbf{PagerDuty} for on-call and email notifications through \textbf{AWS SES}.}
+      \resumeItem{Built \textbf{Prometheus} and \textbf{Grafana} dashboards and Alertmanager routing for host and service metrics, alongside CloudWatch for AWS resources, bringing \textbf{MTTR down about 40\%}, with an RCA and runbook after each incident.}
+      \resumeItem{Added blocking SAST, CVE, Gitleaks, Hadolint, and Trivy scans to CI so failed images never reach ECR.}
+      \resumeItem{Wrote \textbf{Python} and \textbf{Bash} automation for log cleanup, disk and service health checks, and scheduled shutdown of idle dev instances, saving \textbf{10+ hours a week}; set up encrypted MySQL backups with restore drills.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Dream Provider Pvt. Ltd.}{Noida, India (Hybrid)}
+    {Backend Developer Intern}{Sept 2022 -- Feb 2023}
+    \resumeItemListStart
+      \resumeItem{Built \textbf{Node.js} REST API endpoints for user authentication, hostel search, and customer enquiry management.}
+      \resumeItem{Added \textbf{Redis} caching to cut repeated database queries; ran the services under \textbf{PM2} and monitored them with Prometheus and Grafana.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------PROJECTS----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+    {\textbf{OpenStack Operations Skill for Claude Code} (at Octro) $|$ \emph{AI Agent, OpenStack, Linux}}{\textit{Internal}}
+    \resumeItemListStart
+      % TODO(Shivang): if you can, name 2-3 issue types the skill handles (e.g. instances stuck in ERROR, volume attach, networking) -- interviewers will ask.
+      \resumeItem{Created an \textbf{agent skill} to operate, debug, and troubleshoot our OpenStack cluster, built from the debugging knowledge I gained over time by fixing it manually.}
+      \resumeItem{Shared it with the team, who load it into their own agents to fix common, recurring problems themselves, so cluster knowledge is no longer held by one person.}
+    \resumeItemListEnd
+
+  \resumeProjectHeading
+    {\textbf{AWS EC2 Instance Manager} $|$ \emph{Python, AWS CLI, Cron}}{\href{https://github.com/shivang21007/aws-ec2-instance-manager}{\textit{GitHub}}}
+    \resumeItemListStart
+      \resumeItem{Idempotent, ordered start/stop on cron for \textbf{15 LTS dev instances} across 5 environments, taking each from 168 to \textbf{45 running hours a week} and removing about \textbf{73\% of idle compute hours}.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------EDUCATION & CERTIFICATIONS----------
+\section{Education \& Certifications}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {G.L. Bajaj Institute of Technology and Management}{Greater Noida, India}
+    {B.Tech, Computer Science and Engineering}{2021 -- 2025}
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      Certified DevOps Engineer Associate, TrainWithShubham \;|\; \href{https://credentials.certdirectory.io/verify/CRD-8FFHEZGG}{CRD-8FFHEZGG} & \textit{\small May 2026} \\
+    \end{tabular*}
+\resumeSubHeadingListEnd
+
+\end{document}
