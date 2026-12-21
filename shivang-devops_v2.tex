@@ -24,9 +24,9 @@
     pdftitle={Shivang Gupta - DevOps Engineer},
     pdfauthor={Shivang Gupta},
     pdfsubject={DevOps Engineer Resume},
-    pdfkeywords={DevOps, AWS, EC2, VPC, IAM, S3, ECR, Lambda, Route 53, CloudWatch, SES,
+    pdfkeywords={DevOps, AWS, EC2, VPC, IAM, S3, ECR, EKS, Lambda, Route 53, CloudWatch, SES,
                  Docker, Kubernetes, Jenkins, GitLab CI, GitHub Actions, CI/CD,
-                 Terraform, Ansible, Infrastructure as Code, Prometheus, Grafana, Loki,
+                 Terraform, Infrastructure as Code, Prometheus, Grafana, Loki,
                  OpenObserve, PagerDuty, Observability, Node.js, Linux, Networking, Python, Bash,
                  DevSecOps, Trivy, Gitleaks, OpenStack, Claude Code, Codex, AI Agents, RCA, Troubleshooting}
 }
@@ -51,18 +51,18 @@
 \newcommand{\resumeItem}[1]{\item #1}
 
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-1pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
+  \item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\[1pt]
       \textit{\small #3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-2pt}
+    \end{tabular*}\vspace{1pt}
 }
 
 \newcommand{\resumeProjectHeading}[2]{
-  \vspace{-1pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  \item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
       \small #1 & \small #2 \\
-    \end{tabular*}\vspace{-2pt}
+    \end{tabular*}\vspace{1pt}
 }
 
 % Lists built on plain LaTeX `list` (no enumitem needed)
@@ -73,10 +73,14 @@
     \setlength{\leftmargin}{0.22in}\setlength{\labelwidth}{0.12in}\setlength{\labelsep}{0.06in}%
     \setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{1pt}\setlength{\partopsep}{0pt}}\small}{\end{list}}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{outerlist}}
-\newcommand{\resumeSubHeadingListEnd}{\end{outerlist}}
+\newenvironment{entrylist}{\begin{list}{$\bullet$}{%
+    \setlength{\leftmargin}{0.15in}\setlength{\labelwidth}{0.1in}\setlength{\labelsep}{0.05in}%
+    \setlength{\itemsep}{4pt}\setlength{\parsep}{0pt}\setlength{\topsep}{2pt}\setlength{\partopsep}{0pt}}\small}{\end{list}}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{entrylist}}
+\newcommand{\resumeSubHeadingListEnd}{\end{entrylist}}
 \newcommand{\resumeItemListStart}{\begin{innerlist}}
-\newcommand{\resumeItemListEnd}{\end{innerlist}\vspace{2pt}}
+\newcommand{\resumeItemListEnd}{\end{innerlist}}
 
 %-------------------------
 \begin{document}
@@ -95,14 +99,13 @@
 %----------SKILLS----------
 \section{Skills Summary}
 \begin{outerlist}
-  \item \textbf{Cloud}: AWS (EC2, VPC, IAM, S3, ECR, Lambda, ALB, Route 53, CloudWatch, SES), OpenStack
-  \item \textbf{CI/CD \& IaC}: Jenkins, GitLab CI, GitHub Actions, Terraform, Ansible, Git
+  \item \textbf{Cloud}: AWS (VPC, EC2, ECR, S3, Lambda, ALB, EKS, Route 53, SES), OpenStack
+  \item \textbf{CI/CD \& IaC}: Jenkins, GitLab CI, GitHub Actions, Terraform, Git
   \item \textbf{Containers}: Docker, Docker Compose, Kubernetes, Helm
   \item \textbf{Observability}: Prometheus, Alertmanager, Grafana, Loki, OpenObserve, CloudWatch, PagerDuty
   \item \textbf{DevSecOps}: Trivy, Gitleaks, Hadolint, SAST, Dependency CVE Scanning, IAM Least Privilege
-  \item \textbf{Languages \& Data}: Python, Bash/Shell, Go, Node.js, SQL \;|\; MySQL, MongoDB, Redis, RabbitMQ
+  \item \textbf{Languages \& Data}: Python, Bash/Shell, Node.js, SQL \;|\; MySQL, MongoDB, Redis, RabbitMQ
   \item \textbf{Linux \& Networking}: Ubuntu, RHEL, systemd, DNS, TCP/IP, HTTP/S, TLS/SSL, Load Balancing
-  \item \textbf{AI-Assisted Ops}: Claude Code, Codex (debugging, troubleshooting, custom agent skills)
 \end{outerlist}
 
 %----------EXPERIENCE----------
@@ -113,13 +116,13 @@
     {Octro Inc.}{Noida, India}
     {DevOps Engineer}{Sept 2024 -- Present}
     \resumeItemListStart
-      \resumeItem{Replaced a manual Tomcat release process for \textbf{55+ Java Spring Boot microservices}: \textbf{GitLab CI} builds and scans each Docker image and pushes it to \textbf{AWS ECR}, then \textbf{Jenkins} jobs deploy it directly to EC2 hosts, cutting release time from \textbf{1--2 hours to under 20 minutes}.}
-      \resumeItem{Debugged failing Jenkins pipelines and optimized slow ones, cutting build time by about \textbf{30\%}, and supported production deployments end to end.}
-      \resumeItem{Provisioned AWS (EC2, VPC, IAM, S3, Route 53) with reusable \textbf{Terraform} modules and S3/DynamoDB remote state, cutting manual provisioning work by about \textbf{70\%}. Set up \textbf{2 new LTS dev environments} from scratch and deployed services on \textbf{AWS Lambda}.}
+      \resumeItem{Built \textbf{CI/CD pipelines} for \textbf{55+ Java Spring Boot microservices} that replaced a manual Tomcat release process, cutting release time from \textbf{1--2 hours to under 20 minutes}.}
+      \resumeItem{Debugged failing Jenkins pipelines and optimized slow ones, cutting build time by about \textbf{30\%}.}
+      \resumeItem{Provisioned AWS (VPC, EC2, IAM, S3, Route 53) with reusable \textbf{Terraform} modules and S3/DynamoDB remote state, cutting manual provisioning work by about \textbf{70\%}. Set up \textbf{2 new LTS dev environments} from scratch and deployed services on \textbf{AWS Lambda}.}
       \resumeItem{Migrated logging and observability from Loggly to \textbf{OpenObserve} across production and dev, routing alerts to \textbf{PagerDuty} for on-call and email notifications through \textbf{AWS SES}.}
       \resumeItem{Built \textbf{Prometheus} and \textbf{Grafana} dashboards and Alertmanager routing for host and service metrics, alongside CloudWatch for AWS resources, bringing \textbf{MTTR down about 40\%}, with an RCA and runbook after each incident.}
       \resumeItem{Added blocking SAST, CVE, Gitleaks, Hadolint, and Trivy scans to CI so failed images never reach ECR.}
-      \resumeItem{Wrote \textbf{Python} and \textbf{Bash} automation for log cleanup, disk and service health checks, and scheduled shutdown of idle dev instances, saving \textbf{10+ hours a week}; set up encrypted MySQL backups with restore drills.}
+      \resumeItem{Automated log cleanup and disk and service health checks with \textbf{Python} and \textbf{Bash}, saving \textbf{10+ hours a week}; set up encrypted MySQL backups with restore drills.}
     \resumeItemListEnd
 
   \resumeSubheading
@@ -137,7 +140,7 @@
 \resumeSubHeadingListStart
 
   \resumeProjectHeading
-    {\textbf{OpenStack Operations Skill for Claude Code} (at Octro) $|$ \emph{AI Agent, OpenStack, Linux}}{\textit{Internal}}
+    {\textbf{OpenStack Operations Agent Skill} $|$ \emph{AI Agent, OpenStack, Linux}}{\textit{Internal}}
     \resumeItemListStart
       % TODO(Shivang): if you can, name 2-3 issue types the skill handles (e.g. instances stuck in ERROR, volume attach, networking) -- interviewers will ask.
       \resumeItem{Created an \textbf{agent skill} to operate, debug, and troubleshoot our OpenStack cluster, built from the debugging knowledge I gained over time by fixing it manually.}
@@ -159,7 +162,7 @@
     {G.L. Bajaj Institute of Technology and Management}{Greater Noida, India}
     {B.Tech, Computer Science and Engineering}{2021 -- 2025}
   \item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
       Certified DevOps Engineer Associate, TrainWithShubham \;|\; \href{https://credentials.certdirectory.io/verify/CRD-8FFHEZGG}{CRD-8FFHEZGG} & \textit{\small May 2026} \\
     \end{tabular*}
 \resumeSubHeadingListEnd
