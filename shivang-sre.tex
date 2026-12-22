@@ -1,12 +1,12 @@
 %-------------------------
-% Shivang Gupta - Site Reliability Engineer (SRE) Resume
+% Shivang Gupta - Site Reliability Engineer (Cloud & DevOps Operations)
 %-------------------------
 
-\documentclass[11pt, letterpaper]{article}
+\documentclass[10pt, letterpaper]{article}
 
 \usepackage[
-    top=0.2in,
-    bottom=0.4in,
+    top=0.20in,
+    bottom=0.15in,
     left=0.4in,
     right=0.4in
 ]{geometry}
@@ -21,101 +21,108 @@
 \definecolor{linkblue}{rgb}{0.1, 0.27, 0.63}
 \hypersetup{
     colorlinks=true,
-    urlcolor=linkblue
+    urlcolor=linkblue,
+    pdftitle={Shivang Gupta - Site Reliability Engineer},
+    pdfauthor={Shivang Gupta},
+    pdfsubject={SRE / Cloud Operations Resume},
+    pdfkeywords={SRE, Site Reliability Engineering, Cloud Operations, DevOps, Incident Response,
+                 Root Cause Analysis, RCA, Runbooks, Monitoring, Observability, Alerting,
+                 Prometheus, Grafana, Loki, Alertmanager, CloudWatch, Linux, systemd,
+                 Troubleshooting, Networking, DNS, TCP/IP, HTTP, Load Balancing,
+                 AWS, EC2, S3, IAM, VPC, Route 53, ALB, Kubernetes, Docker, Helm, Terraform,
+                 Python, Bash, Shell Scripting, Automation, Escalation, Maintenance Windows}
 }
 
 % Page Setup
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=2em
+\sloppy
 
-\titleformat{\section}{\vspace{-5pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\titleformat{\section}{\vspace{-7pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
 
-
-\setlength{\leftmargini}{0.15in}
-
-% Itemize spacing patch
-% Itemize spacing
+% Compact, ATS-safe bullet lists (single column, no tables, no graphics)
+\setlength{\leftmargini}{0.16in}
 \makeatletter
-% Itemize spacing patch
 \let\olditemize\itemize
-\def\itemize{\olditemize\itemsep=2pt \parsep=0pt \parskip=0pt \topsep=2pt}
-
+\def\itemize{\olditemize\itemsep=1pt \parsep=0pt \parskip=0pt \topsep=1pt}
 \makeatother
 
 %-------------------------
 \begin{document}
 
 \begin{center}
-    {\LARGE \textbf{Shivang Gupta}} \\ \vspace{2pt}
-    Delhi, India \;|\;
-    \href{mailto:shivanggupta2611@gmail.com}{shivanggupta2611@gmail.com} \;|\;
-    +918081260068 \\ \vspace{2pt}
-    % \href{https://shivanggupta.in}{shivanggupta.in} \;|\;
-    \href{https://linkedin.com/in/shivang21007}{linkedin.com/in/shivang21007} \;|\;
-    \href{https://github.com/shivang21007}{github.com/shivang21007}
+    {\huge \textbf{Shivang Gupta}} \\ \vspace{5pt}
+    Noida, India \;|\; \href{mailto:shivanggupta2611@gmail.com}{shivanggupta2611@gmail.com} \;|\; +91 80812 60068 \;|\;
+    \href{https://shivanggupta.in}{Portfolio} \;|\; \href{https://www.linkedin.com/in/shivang21007/}{LinkedIn} \;|\; \href{https://github.com/shivang21007}{GitHub}
 \end{center}
 
 %-------------------------
-\section*{Professional Summary}
-\vspace{2pt}
-DevOps \& Site Reliability Engineer with hands-on experience in Kubernetes, Terraform, CI/CD, and AWS. Proven track record in building scalable cloud-native infrastructure, enhancing observability, automating workflows, and reducing MTTR to ensure highly reliable production systems.
+\section*{Summary}
+\vspace{0pt}
+Site Reliability and DevOps Engineer with 2 years of experience keeping a high-traffic production platform of \textbf{55+ Java microservices} healthy on Kubernetes and AWS. Owns the monitoring and alerting stack (Prometheus, Alertmanager, Grafana, Loki, CloudWatch), investigates service degradation and resource issues down to the Linux and container layer, and writes Python and Bash tooling to automate diagnostics and remediation. Comfortable troubleshooting under pressure, running changes inside maintenance windows, and closing incidents with an RCA and runbook.
 
 %-------------------------
-\section*{Experience}
-
-\vspace{2pt}
-\textbf{DevOps Engineer} $|$ \emph{Octro Inc., Noida} \hfill Sept 2024 -- Present
-\begin{itemize}
-    \item Orchestrated scalable Kubernetes production workloads, leveraging rolling deployments, autoscaling (HPA), and ingress controllers to ensure high availability for microservices.
-    \item Provisioned AWS infrastructure (EC2, S3, IAM, Route53) using Terraform, establishing Infrastructure as Code (IaC) and reducing manual provisioning effort by 70\%.
-    \item Engineered robust CI/CD pipelines via GitHub Actions and GitOps workflows, cutting deployment time by 50\% and achieving automated, zero-downtime releases.
-    \item Deployed a centralized observability stack (Prometheus, Grafana, Loki, OpenTelemetry), streamlining production troubleshooting and decreasing MTTR by $\sim$40\%.
-    \item Automated toil-heavy operations and infrastructure workflows using Python and Bash, alongside implementing automated, encrypted MySQL backups for disaster recovery.
-    \item Integrated Trivy container scanning and compliance validations into deployment pipelines to significantly harden the platform's security posture.
-\end{itemize}
-
-%-------------------------
-\section*{Projects}
-
-\vspace{2pt}
-\textbf{Production-Grade GitOps CI/CD \& Observability Platform}
-\begin{itemize}
-    \item Architected an end-to-end GitOps delivery platform using ArgoCD, Kubernetes, and Terraform for declarative infrastructure and automated application deployments.
-    \item Developed CI/CD workflows via GitHub Actions featuring automated rollback, SAST, and Trivy container scanning for secure and consistent releases.
-    \item Engineered a full-stack observability solution integrating Prometheus, Grafana, Loki, and OpenTelemetry for comprehensive metric tracking and distributed tracing.
-    \item Configured robust alerting pipelines and custom dashboards to monitor application health, latency, and resource saturation across Kubernetes clusters.
-\end{itemize}
-
-\vspace{4pt}
-\textbf{Kubernetes Reliability \& Monitoring Lab}
-\begin{itemize}
-    \item Built a production-grade Kubernetes cluster to simulate complex environments, focusing on reliability engineering, advanced networking, and persistent storage.
-    \item Configured readiness/liveness probes, namespace isolation, and workload autoscaling to enforce best practices in resource management and fault tolerance.
-    \item Executed chaos engineering scenarios (node/pod failures) to validate incident response strategies, service recovery, and alerting pipelines via Prometheus.
-\end{itemize}
-
-%-------------------------
-\section*{Skills}
-
-\vspace{2pt}
+\section*{Technical Skills}
+\vspace{0pt}
 \begin{list}{}{%
     \setlength{\leftmargin}{0pt}%
     \setlength{\itemindent}{0pt}%
     \setlength{\labelwidth}{0pt}%
     \setlength{\labelsep}{0pt}%
     \setlength{\topsep}{2pt}%
-    \setlength{\itemsep}{2pt}%
+    \setlength{\itemsep}{1pt}%
     \setlength{\parsep}{0pt}%
 }
-    \item \textbf{Technical Skills:} Kubernetes,\hspace{2pt} Docker,\hspace{2pt} Terraform,\hspace{2pt} AWS,\hspace{2pt} GitHub Actions,\hspace{2pt} ArgoCD,\hspace{2pt} GitOps,\hspace{2pt} Linux,\hspace{2pt} CI/CD,\hspace{2pt} Prometheus,\hspace{2pt} Grafana,\hspace{2pt} Loki,\hspace{2pt} OpenTelemetry,\hspace{2pt} Python,\hspace{2pt} Bash,\hspace{2pt} MySQL,\hspace{2pt} Redis,\hspace{2pt} Infrastructure as Code,\hspace{2pt} Observability,\hspace{2pt} Monitoring,\hspace{2pt} Incident Response,\hspace{2pt} SLI/SLO/SLA,\hspace{2pt} Root Cause Analysis,\hspace{2pt} Distributed Systems
+    \item \textbf{Monitoring \& Incident Response:} Prometheus, Alertmanager, Grafana, Loki, CloudWatch, Dashboards, Alert Routing, Log Analysis, Triage, Escalation, RCA, Runbooks
+    \item \textbf{Linux \& Networking:} Linux/Unix (Ubuntu, RHEL), systemd, journalctl, Process/Resource Monitoring, Filesystem \& Disk Troubleshooting, DNS, TCP/IP, HTTP/S, TLS/SSL, Load Balancing
+    \item \textbf{Cloud (AWS):} EC2, S3, IAM, VPC, CloudWatch, Route 53, ALB, ECR, Cost Optimization
+    \item \textbf{Containers \& Orchestration:} Kubernetes (kubeadm, self-managed), Docker, Helm, Argo CD, Autoscaling, NGINX Ingress, Docker Compose
+    \item \textbf{Scripting \& Automation:} Python, Bash/Shell, Go, SQL, Cron, Terraform, Ansible, Git, YAML \;|\; \textbf{Data:} MySQL, MongoDB, Redis, RabbitMQ, ZooKeeper
+    \item \textbf{CI/CD \& Practices:} GitLab CI, GitHub Actions, Jenkins, GitOps, Maintenance Windows, Secrets \& Access Management, Agile/Scrum, Jira
 \end{list}
 
 %-------------------------
-\section*{Education}
+\section*{Experience}
+\vspace{0pt}
+\textbf{DevOps / Site Reliability Engineer} $|$ \emph{Octro Inc., Noida} \hfill Sept 2024 -- Present
+\begin{itemize}
+    \item Own the monitoring stack on Prometheus, Alertmanager, Grafana, and Loki across cluster and application workloads, building per-service dashboards and alert routing that cut \textbf{MTTR by about 40\%}, with an RCA and runbook after each incident.
+    \item Investigate and resolve production issues day to day: service degradation, failed jobs, pods stuck in crash loops, disk and memory saturation, and failing systemd units, working from dashboards and logs down to the host to restore service.
+    \item Keep \textbf{55+ Java Spring Boot microservices} available on a self-managed \textbf{kubeadm} cluster, scaling and restarting workloads, checking pod and node health, and routing traffic through NGINX ingress, with no user-facing downtime during releases.
+    \item Wrote \textbf{Python} and \textbf{Bash} tooling to automate recurring diagnostics and remediation, covering disk and service health checks, log cleanup, and scheduled shutdown of idle dev instances, saving \textbf{10+ hours of manual work a week} and lowering AWS cost.
+    \item Run AWS day-to-day operations across EC2, VPC, IAM, S3, Route 53, and CloudWatch, and provision it repeatably with Terraform, cutting manual provisioning work by roughly \textbf{70\%}.
+    \item Execute infrastructure and release changes inside planned maintenance windows using canary and rolling update strategies, rolling back when a release misbehaves.
+    \item Handle credentials and access with security discipline: least-privilege IAM, application secrets moved out of repositories into per-environment Kubernetes Secrets, and automated secret detection and image scanning in the pipeline.
+    \item Replaced a manual Tomcat release process with a GitOps pipeline on GitLab CI, AWS ECR, and Argo CD, cutting release time from \textbf{1--2 hours to under 20 minutes} and removing manual packaging and file copying.
+\end{itemize}
+
+%-------------------------
+\section*{Projects}
+\vspace{0pt}
+\textbf{AWS EC2 Instance Manager -- Scheduled Fleet Start/Stop} \hfill \href{https://github.com/shivang21007/aws-ec2-instance-manager}{\textit{GitHub}}
+\begin{itemize}
+    \item Built a Python operational CLI driving the AWS CLI to schedule startup and shutdown of \textbf{15 dev EC2 instances} across 5 environments on cron, taking each instance from 168 to \textbf{45 running hours a week} and removing \textbf{\textasciitilde 73\% of idle compute hours}.
+    \item Reads live instance state before every action so repeated runs stay idempotent and safe to retry, with ordered startup and shutdown, per-instance error isolation, and non-zero exit codes so a failed run raises an alert instead of failing silently.
+\end{itemize}
 
 \vspace{2pt}
-\textbf{B.Tech in Computer Science and Engineering} \hfill 2021 -- 2025 \\
-\textit{G.L. Bajaj Institute of Technology and Management, Greater Noida}
+\textbf{Disk Health Monitoring} \hfill \href{https://github.com/shivang21007/disk-health-monitoring}{\textit{GitHub}}
+\begin{itemize}
+    \item Python tool that reads SMART attributes from attached drives and generates health reports, surfacing failing disks before they take a host down.
+\end{itemize}
+
+%-------------------------
+\section*{Education}
+\vspace{0pt}
+\textbf{B.Tech, Computer Science and Engineering} \;|\; \textit{G.L. Bajaj Institute of Technology and Management} \hfill 2021 -- 2025
+
+%-------------------------
+\section*{Certifications}
+\vspace{0pt}
+\textbf{Certified DevOps Engineer Associate}, TrainWithShubham \;|\; \href{https://credentials.certdirectory.io/verify/CRD-8FFHEZGG}{CRD-8FFHEZGG} \hfill May 2026
 
 \end{document}

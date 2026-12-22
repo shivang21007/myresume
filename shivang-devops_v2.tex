@@ -24,11 +24,11 @@
     pdftitle={Shivang Gupta - DevOps Engineer},
     pdfauthor={Shivang Gupta},
     pdfsubject={DevOps Engineer Resume},
-    pdfkeywords={DevOps, AWS, EC2, VPC, IAM, S3, ECR, EKS, Lambda, Route 53, CloudWatch, SES,
+    pdfkeywords={DevOps, AWS, Azure, GCP, EC2, VPC, IAM, S3, ECR, EKS, Lambda, Route 53, CloudWatch, SES,
                  Docker, Kubernetes, Jenkins, GitLab CI, GitHub Actions, CI/CD,
                  Terraform, Infrastructure as Code, Prometheus, Grafana, Loki,
-                 OpenObserve, PagerDuty, Observability, Node.js, Linux, Networking, Python, Bash,
-                 DevSecOps, Trivy, Gitleaks, OpenStack, Claude Code, Codex, AI Agents, RCA, Troubleshooting}
+                 OpenObserve, PagerDuty, Observability, Node.js, Linux, Networking, Python, Bash, Golang, DevSecOps, Trivy, Gitleaks, Hadolint, SAST, Dependency CVE Scanning,
+                 DevSecOps, Trivy, Gitleaks, OpenStack, Claude Code, Codex, AI Agents, RCA, Troubleshooting, Microservices, MySQL, MongoDB, Redis, RabbitMQ, ZooKeeper, kafka, LLM Inference, LLM Agents, LLMops}
 }
 
 \pagestyle{fancy}
@@ -116,12 +116,12 @@
     {Octro Inc.}{Noida, India}
     {DevOps Engineer}{Sept 2024 -- Present}
     \resumeItemListStart
-      \resumeItem{Built \textbf{CI/CD pipelines} for \textbf{55+ Java Spring Boot microservices} that replaced a manual Tomcat release process, cutting release time from \textbf{1--2 hours to under 20 minutes}.}
-      \resumeItem{Debugged failing Jenkins pipelines and optimized slow ones, cutting build time by about \textbf{30\%}.}
+      \resumeItem{Build \textbf{CI/CD pipelines} for \textbf{55+ Java Spring Boot microservices} that replaced a manual Tomcat release process, reduce release time from \textbf{1--2 hours to under 20 minutes}.}
+      \resumeItem{Debugged failing Jenkins pipelines and optimized slow ones, reduce build time by about \textbf{30\%}.}
       \resumeItem{Provisioned AWS (VPC, EC2, IAM, S3, Route 53) with reusable \textbf{Terraform} modules and S3/DynamoDB remote state, cutting manual provisioning work by about \textbf{70\%}. Set up \textbf{2 new LTS dev environments} from scratch and deployed services on \textbf{AWS Lambda}.}
-      \resumeItem{Migrated logging and observability from Loggly to \textbf{OpenObserve} across production and dev, routing alerts to \textbf{PagerDuty} for on-call and email notifications through \textbf{AWS SES}.}
-      \resumeItem{Built \textbf{Prometheus} and \textbf{Grafana} dashboards and Alertmanager routing for host and service metrics, alongside CloudWatch for AWS resources, bringing \textbf{MTTR down about 40\%}, with an RCA and runbook after each incident.}
-      \resumeItem{Added blocking SAST, CVE, Gitleaks, Hadolint, and Trivy scans to CI so failed images never reach ECR.}
+      \resumeItem{Migrated logging and observability platform i.e. Loggly to \textbf{OpenObserve} across production and dev, implementaed alerts to \textbf{PagerDuty} for on-call and email notifications through \textbf{AWS SES}.}
+      \resumeItem{Build \textbf{Prometheus} and \textbf{Grafana} dashboards and Alertmanager routing for host and service metrics, alongside CloudWatch for AWS resources, bringing \textbf{MTTR down about 40\%}, with an RCA and runbook after each incident.}
+      \resumeItem{Added blocking SAST, CVE, Gitleaks, Hadolint, and Trivy scans to CI so vulnerable images never reach ECR.}
       \resumeItem{Automated log cleanup and disk and service health checks with \textbf{Python} and \textbf{Bash}, saving \textbf{10+ hours a week}; set up encrypted MySQL backups with restore drills.}
     \resumeItemListEnd
 
@@ -130,7 +130,7 @@
     {Backend Developer Intern}{Sept 2022 -- Feb 2023}
     \resumeItemListStart
       \resumeItem{Built \textbf{Node.js} REST API endpoints for user authentication, hostel search, and customer enquiry management.}
-      \resumeItem{Added \textbf{Redis} caching to cut repeated database queries; ran the services under \textbf{PM2} and monitored them with Prometheus and Grafana.}
+      \resumeItem{Added \textbf{Redis} caching to cut frequent database queries; ran the services with \textbf{PM2} and monitored them with Prometheus and Grafana.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
