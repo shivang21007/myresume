@@ -1,0 +1,137 @@
+%-------------------------
+% Shivang Gupta - DevOps Engineer Resume (v3)
+% Same layout as shivang-devops.tex; experience follows the LinkedIn roles.
+%-------------------------
+
+\documentclass[10pt, letterpaper]{article}
+
+\usepackage[
+    top=0.20in,
+    bottom=0.15in,
+    left=0.4in,
+    right=0.4in
+]{geometry}
+
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% Custom Colors for Links
+\definecolor{linkblue}{rgb}{0.1, 0.27, 0.63}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=linkblue,
+    pdftitle={Shivang Gupta - DevOps Engineer},
+    pdfauthor={Shivang Gupta},
+    pdfsubject={DevOps Engineer Resume},
+    pdfkeywords={DevOps, AWS, VPC, EC2, ECR, S3, Lambda, ALB, EKS, Route 53, SES, CloudWatch,
+                 Jenkins, GitLab CI, GitHub Actions, CI/CD, Terraform, Infrastructure as Code,
+                 Docker, Docker Compose, Kubernetes, Helm, HPA, GitOps, OpenTelemetry, Prometheus, Grafana, Loki, Alertmanager,
+                 OpenObserve, PagerDuty, Observability, Linux, CentOS, RHEL, PXE, Kickstart, Bare Metal,
+                 OpenStack, Python, Bash, DevSecOps, Trivy, Gitleaks, Hadolint, SAST,
+                 MySQL, Redis, MongoDB, RabbitMQ, Microservices, AI Agents, Claude Code, Codex}
+}
+
+% Page Setup
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=2em
+\sloppy
+
+\titleformat{\section}{\vspace{-7pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Compact, ATS-safe bullet lists (single column, no tables, no graphics)
+\setlength{\leftmargini}{0.16in}
+\makeatletter
+\let\olditemize\itemize
+\def\itemize{\olditemize\itemsep=1pt \parsep=0pt \parskip=0pt \topsep=1pt}
+\makeatother
+
+%-------------------------
+\begin{document}
+
+\begin{center}
+    {\huge \textbf{Shivang Gupta}} \\ \vspace{5pt}
+    Noida, India \;|\; \href{mailto:shivanggupta2611@gmail.com}{shivanggupta2611@gmail.com} \;|\; \href{tel:+918081260068}{+91 80812 60068} \;|\;
+    \href{https://shivanggupta.in}{Portfolio} \;|\; \href{https://www.linkedin.com/in/shivang21007/}{LinkedIn} \;|\; \href{https://github.com/shivang21007}{GitHub}
+\end{center}
+
+%-------------------------
+\section*{Summary}
+\vspace{0pt}
+DevOps Engineer with 2+ years running Kubernetes, CI/CD, AWS, and on-premise infrastructure for a high-traffic gaming platform of \textbf{55+ Java microservices}. Builds GitHub Actions and GitOps pipelines, provisions AWS with Terraform, automates bare-metal provisioning and database backups, and keeps production observable with Prometheus, Grafana, Loki, and OpenTelemetry. Uses AI agents (\textbf{Claude Code}, \textbf{Codex}) to debug faster and build agent skills the team reuses.
+
+%-------------------------
+\section*{Technical Skills}
+\vspace{0pt}
+\begin{list}{}{%
+    \setlength{\leftmargin}{0pt}%
+    \setlength{\itemindent}{0pt}%
+    \setlength{\labelwidth}{0pt}%
+    \setlength{\labelsep}{0pt}%
+    \setlength{\topsep}{2pt}%
+    \setlength{\itemsep}{1pt}%
+    \setlength{\parsep}{0pt}%
+}
+    \item \textbf{Cloud \& OS:} AWS (VPC, EC2, ECR, S3, Lambda, ALB, EKS, Route 53, SES), OpenStack, Linux (Ubuntu, RHEL, CentOS)
+    \item \textbf{CI/CD \& IaC:} GitHub Actions, GitOps, GitLab CI, Jenkins, Terraform, Git
+    \item \textbf{Containers \& Orchestration:} Kubernetes, Docker, Docker Compose, Helm, HPA/Autoscaling, Ingress Controllers
+    \item \textbf{Observability \& Reliability:} Prometheus, Alertmanager, Grafana, Loki, OpenTelemetry, OpenObserve, CloudWatch, PagerDuty, RCA
+    \item \textbf{DevSecOps:} Trivy, Gitleaks, Hadolint, SAST, Dependency CVE Scanning, IAM Least Privilege
+    \item \textbf{AI \& Automation:} AI Agents (Claude Code, Codex), Agent Skills, Python, Bash/Shell
+    \item \textbf{Data \& Networking:} MySQL, Redis, MongoDB, RabbitMQ, SQL \;|\; DNS, TCP/IP, HTTP/S, TLS/SSL, Load Balancing
+\end{list}
+
+%-------------------------
+\section*{Experience}
+\vspace{0pt}
+\textbf{Member of Technical Staff} $|$ \emph{Octro Inc., Noida} \hfill July 2025 -- Present
+\begin{itemize}
+    \item Orchestrated scalable \textbf{Kubernetes} production workloads, leveraging rolling deployments, autoscaling (HPA), and ingress controllers to ensure high availability for microservices.
+    \item Provisioned AWS infrastructure (EC2, S3, IAM, Route 53) using \textbf{Terraform}, establishing Infrastructure as Code (IaC) and reducing manual provisioning effort by \textbf{70\%}.
+    \item Engineered robust \textbf{CI/CD} pipelines via GitHub Actions and GitOps workflows, cutting deployment time by \textbf{50\%} and achieving automated, zero-downtime releases.
+    \item Deployed a centralized observability stack (\textbf{Prometheus, Grafana, Loki, OpenTelemetry}), streamlining production troubleshooting and decreasing \textbf{MTTR by $\sim$40\%}.
+    \item Automated toil-heavy operations and infrastructure workflows using \textbf{Python} and \textbf{Bash}, alongside implementing automated, encrypted MySQL backups for disaster recovery.
+    \item Integrated \textbf{Trivy} container scanning and compliance validations into deployment pipelines to significantly harden the platform's security posture.
+    \item Use \textbf{AI agents} (Claude Code, Codex) to debug faster; built an \textbf{agent skill} to operate and troubleshoot our \textbf{OpenStack} cluster from what I learned fixing it by hand, which the team now loads into their own agents to fix recurring issues.
+\end{itemize}
+
+\vspace{2pt}
+\textbf{DevOps Engineer Intern} $|$ \emph{Octro Inc., Noida} \hfill Sept 2024 -- July 2025
+\begin{itemize}
+    \item \textbf{Automated On-Premise Server Provisioning:} Built PXE Boot servers with Kickstart-based automation to provision bare-metal servers in remote data centers, reducing manual setup effort by \textbf{90\%} and saving the cost of manual booting.
+    \item \textbf{MySQL Backup Automation \& Tape Integration:} Designed a backup scheduler to automate incremental daily and biweekly full MySQL backups across multiple game databases, with encrypted long-term archival to tape.
+    \item \textbf{Production Infra Hardening and OS Upgrades:} Orchestrated the end-to-end upgrade of the production cluster (TeenPatti game servers) from \textbf{CentOS 7 to CentOS 9}.
+    \item \textbf{Redis Cluster Optimization and Load Balancing:} Configured a \textbf{24-node Redis cluster} with master--slave topology to improve high availability.
+\end{itemize}
+
+\vspace{2pt}
+\textbf{Backend Developer Intern} $|$ \emph{Dream Provider Pvt. Ltd., Noida (Hybrid)} \hfill Sept 2022 -- Feb 2023
+\begin{itemize}
+    \item Built \textbf{Node.js} REST API endpoints for user authentication, hostel search, and customer enquiry management.
+    \item Added \textbf{Redis} caching to cut repeated database queries; ran services with \textbf{PM2}, monitored via Prometheus/Grafana.
+\end{itemize}
+
+%-------------------------
+\section*{Projects}
+\vspace{0pt}
+\textbf{AWS EC2 Instance Manager -- Scheduled Dev Fleet Start/Stop} \hfill \href{https://github.com/shivang21007/aws-ec2-instance-manager}{\textit{GitHub}}
+\begin{itemize}
+    \item Built a \textbf{Python 3} tool on the \textbf{AWS CLI} that starts and stops \textbf{15 LTS dev instances} across 5 environments on cron, taking each from 168 to \textbf{45 running hours a week} and removing about \textbf{73\% of idle compute hours}.
+    \item Checks live state before every action so reruns are idempotent, starts infra before app instances, and exits non-zero on failure.
+\end{itemize}
+
+%-------------------------
+\section*{Education \& Certifications}
+\vspace{0pt}
+\textbf{B.Tech, Computer Science and Engineering} \;|\; \textit{G.L. Bajaj Institute of Technology and Management} \hfill 2021 -- 2025 \\[1pt]
+\textbf{Certified DevOps Engineer Associate}, TrainWithShubham \;|\; \href{https://credentials.certdirectory.io/verify/CRD-8FFHEZGG}{CRD-8FFHEZGG} \hfill May 2026
+
+\end{document}
